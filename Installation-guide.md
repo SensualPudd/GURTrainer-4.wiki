@@ -1,4 +1,4 @@
-OBS!<br><br/>
+OBS!
 This installation guide is meant for those who already got gurtrainer 3.0<br><br/>
 
 # If you have had GURTrainer 3.0 please follow this guide:<br><br/>
