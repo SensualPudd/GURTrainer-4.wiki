@@ -1,4 +1,5 @@
-There are 2 versions of this if you have got GURTrainer 3.0 or not
+OBS!<br><br/>
+This installation guide is meant for those who already got gurtrainer 3.0<br><br/>
 
 # If you have had GURTrainer 3.0 please follow this guide:<br><br/>
 1. first thing off you need to download the GURTrainer 4.0 file from [here]()<br><br/>
@@ -23,5 +24,3 @@ Now it should look something like this where you have 2 GURtrainer files:<br><br
 9. When it's all done you can go ahead and download 4.0, simply double click the file and press continue on everything.<br><br/>
 
 10. Have fun!<br><br/>
-
-# If you haven't had GURTrainer 3.0 please follow this guide:
