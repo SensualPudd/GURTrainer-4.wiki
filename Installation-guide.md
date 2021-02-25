@@ -5,7 +5,7 @@ There are 2 versions of this if you have got GURTrainer 3.0 or not
 1. first thing off you need to download the GURTrainer 4.0 file from [here]()
 
 2. Locate the folder in your downloads folder:
-<a img src ="/%40Resources/wiki/2.png>"<a/>
+![](https://github.com/SensualPudd/GURTrainer-4/blob/main/%40Resources/wiki/2.png)
 
 
 3. right-click the zip file and extract it into a folder or anywhere you want
