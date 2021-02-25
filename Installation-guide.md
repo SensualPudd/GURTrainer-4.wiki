@@ -1,6 +1,6 @@
 There are 2 versions of this if you have got GURTrainer 3.0 or not
 
-# If you have had GURTrainer 3.0 please follow this guide:
+# If you have had GURTrainer 3.0 please follow this guide:<br><br/>
 1. first thing off you need to download the GURTrainer 4.0 file from [here]()
 
 2. Locate the folder in your downloads folder:
