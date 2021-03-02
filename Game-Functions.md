@@ -48,8 +48,8 @@ The game will now save your settings upon opening and closing the app, making it
 ### Game Timer
 
 The game timer is a hugely useful option for informing you on how your pace is. This option is also available in the original game.
-When toggled on it will constantly show a timer in the background of every level. This timer will always display the total time and is, therefore, most useful with the [Normal](#Normal-Score-screen) score screen. The only time the timer will adapt is when you press R to reset the level.
-If R is pressed the timer will reset back to the time it had at the beginning of that level/the latest death. <br></br>
+When toggled on it will constantly show a timer in the background of every level. This timer will always display the total time and is, therefore, most useful with the [Normal](#Normal-Score-screen) score screen. The only time the timer will adapt is when you press ```R``` to reset the level.
+If ```R``` is pressed the timer will reset back to the time it had at the beginning of that level/the latest death. <br></br>
 ![](https://i.imgur.com/cNrmA5r.png)
 
 
@@ -65,8 +65,10 @@ Particles off:
 ![](https://media.giphy.com/media/9ntq17q5ld9oWwPoxO/giphy.gif)
 
 ### Score screens
+The score screens are the biggest update in 4.0, there are 3 different score screens that you can change depending on what you want to practice.
 
 ### Normal Score screen
+The normal score screen is the most basic of the 3. It is best used when you want to train to play full playthroughs.
 
 ### IL Score screen
 
