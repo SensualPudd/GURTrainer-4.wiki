@@ -49,7 +49,7 @@ The game will now save your settings upon opening and closing the app, making it
 
 The game timer is a hugely useful option for informing you on how your pace is. This option is also available in the original game.
 When toggled on it will constantly show a timer in the background of every level. This timer will always display the total time and is, therefore, most useful with the [Normal](#Normal-Score-screen) score screen. The only time the timer will adapt is when you press R to reset the level.
-If R is pressed the timer will reset back to the time it had at the beginning of that level/the latest death.
+If R is pressed the timer will reset back to the time it had at the beginning of that level/the latest death. <br></br>
 ![](https://i.imgur.com/cNrmA5r.png)
 
 
@@ -57,9 +57,11 @@ If R is pressed the timer will reset back to the time it had at the beginning of
 Particles are an option that will toggle on or off particles. It is generally advised to turn off particles while playing due to it being much
 easier on the eyes and more pleasant to watch and play for an extended amount of time without them.<br></br>
 Particles on:
+
 ![](https://media.giphy.com/media/9criwMNpCNZf5tpr4E/giphy.gif)
 
-Particles off: <br></br>
+Particles off:
+
 ![](https://media.giphy.com/media/9ntq17q5ld9oWwPoxO/giphy.gif)
 
 ### Score screens
