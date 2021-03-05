@@ -2,4 +2,4 @@ Welcome to the GURTrainer-4 wiki!
 
 #### Table of content
 * [Game functions](https://github.com/SensualPudd/GURTrainer-4/wiki/Game-Functions)
-* [Instalation guide](https://github.com/SensualPudd/GURTrainer-4/wiki/Installation-guide)
+* [Installation guide](https://github.com/SensualPudd/GURTrainer-4/wiki/Installation-guide)
