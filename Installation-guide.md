@@ -2,7 +2,7 @@ OBS!
 This installation guide is meant for those who already got gurtrainer 3.0<br><br/>
 
 # If you have had GURTrainer 3.0 please follow this guide:<br><br/>
-1. first thing off you need to download the GURTrainer 4.0 file from [here]()<br><br/>
+1. first thing off you need to download the GURTrainer 4.0 file from [here](https://www.speedrun.com/tools/GURTrainer_3b7q6.zip)<br><br/>
 
 2. Locate the folder in your downloads folder:<br><br/>
 ![](https://github.com/SensualPudd/GURTrainer-4/blob/main/%40Resources/wiki/2.png)<br><br/>
